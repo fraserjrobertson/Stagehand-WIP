@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fixture Records (web)</title>
+<!-- Offline fixture: no external resources, synthetic names only. Two History buttons: one in the toolbar,
+     one per row. Row selection is aria-selected; hover is visual only (not exposed to Accessibility). -->
+<style>
+  body { font: 14px -apple-system, system-ui, sans-serif; margin: 24px; }
+  table { border-collapse: collapse; width: 520px; }
+  td { padding: 6px 10px; border-bottom: 1px solid #ddd; }
+  tr[aria-selected="true"] { background: #dbe9ff; }
+  tr:hover { outline: 2px dashed #999; }
+  #status { color: #555; margin-top: 12px; }
+</style>
+</head>
+<body>
+<div role="toolbar" aria-label="Actions">
+  <button data-act="History">History</button>
+  <button data-act="Archive">Archive</button>
+  <button data-act="Send">Send</button>
+</div>
+<table role="grid" aria-label="Records">
+  <tbody id="rows"></tbody>
+</table>
+<p id="status">Synthetic records only. Buttons have no effect.</p>
+<script>
+  const names = ["Alex Chen", "Alex Moore", "Priya Shah", "Sam Okafor"];
+  const params = new URLSearchParams(location.search);
+  let selected = Number(params.get("select") || 0);
+  const tbody = document.getElementById("rows");
+  function draw() {
+    tbody.innerHTML = "";
+    names.forEach((n, i) => {
+      const tr = document.createElement("tr");
+      tr.setAttribute("role", "row");
+      tr.setAttribute("aria-selected", String(i === selected));
+      tr.innerHTML = `<td role="gridcell">${n}</td><td role="gridcell"><button data-act="History">History</button></td>`;
+      tr.addEventListener("click", e => { if (e.target.tagName !== "BUTTON") { selected = i; draw(); } });
+      tbody.appendChild(tr);
+    });
+  }
+  document.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    const row = b.closest("tr");
+    const who = row ? row.firstChild.textContent : names[selected];
+    document.getElementById("status").textContent = `${b.dataset.act} pressed for ${who} (fixture: no effect)`;
+  });
+  draw();
+</script>
+</body>
+</html>

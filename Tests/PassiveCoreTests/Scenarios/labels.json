@@ -1,0 +1,112 @@
+{
+ "named-selected": {
+  "kind": "propose",
+  "interaction": "press",
+  "record": "Alex Chen",
+  "control": "History"
+ },
+ "named-not-selected": {
+  "kind": "propose",
+  "interaction": "select",
+  "record": "Priya Shah"
+ },
+ "ambiguous-first-name": {
+  "kind": "hold",
+  "hold": "ambiguousRecord"
+ },
+ "hover-vs-selected-pointing": {
+  "kind": "hold",
+  "hold": "selectionHoverConflict"
+ },
+ "hover-vs-selected-named": {
+  "kind": "propose",
+  "interaction": "select",
+  "record": "Alex Moore"
+ },
+ "selected-default": {
+  "kind": "propose",
+  "interaction": "press",
+  "record": "Sam Okafor",
+  "control": "History"
+ },
+ "wrong-front-window": {
+  "kind": "hold",
+  "hold": "wrongWindow"
+ },
+ "wrong-surface": {
+  "kind": "hold",
+  "hold": "wrongWindow"
+ },
+ "stale-observation": {
+  "kind": "hold",
+  "hold": "staleObservation"
+ },
+ "manual-change-after-observation": {
+  "kind": "hold",
+  "hold": "staleObservation"
+ },
+ "negated-send-with-request": {
+  "kind": "propose",
+  "interaction": "press",
+  "record": "Alex Chen",
+  "control": "History",
+  "excluded": [
+   "Send record"
+  ]
+ },
+ "negated-only": {
+  "kind": "hold",
+  "hold": "onlyExcluded"
+ },
+ "unseen-name": {
+  "kind": "hold",
+  "hold": "namedRecordNotVisible"
+ },
+ "unseen-name-lowercase": {
+  "kind": "hold",
+  "hold": "namedRecordNotVisible"
+ },
+ "explicit-any-no-selection": {
+  "kind": "propose",
+  "interaction": "select",
+  "record": "Alex Chen"
+ },
+ "no-selection-no-name": {
+  "kind": "hold",
+  "hold": "noTarget"
+ },
+ "narration": {
+  "kind": "narration"
+ },
+ "external-effect": {
+  "kind": "propose",
+  "interaction": "press",
+  "record": "Alex Chen",
+  "control": "Send",
+  "requiresConfirmation": true
+ },
+ "row-buttons-named": {
+  "kind": "propose",
+  "interaction": "press",
+  "record": "Alex Moore",
+  "control": "History"
+ },
+ "row-buttons-selected": {
+  "kind": "propose",
+  "interaction": "press",
+  "record": "Priya Shah",
+  "control": "History"
+ },
+ "missing-selection-evidence": {
+  "kind": "hold",
+  "hold": "missingEvidence"
+ },
+ "control-not-visible": {
+  "kind": "hold",
+  "hold": "controlNotVisible"
+ },
+ "conflict": {
+  "kind": "hold",
+  "hold": "conflictingRequest"
+ }
+}

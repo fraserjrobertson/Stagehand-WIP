@@ -1,0 +1,2187 @@
+[
+ {
+  "name": "named-selected",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show Alex Chen's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "named-not-selected",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Now show Priya Shah's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "ambiguous-first-name",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Let's look at Alex's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "hover-vs-selected-pointing",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": true
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show this one's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "hover-vs-selected-named",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": true
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show Alex Moore's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "selected-default",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "show the history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "wrong-front-window",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": false,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show Alex Chen's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "wrong-surface",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records 2"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show Alex Chen's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "stale-observation",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 6.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show Alex Chen's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "manual-change-after-observation",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show Alex Chen's history",
+   "start": 9.3,
+   "end": 10.5
+  },
+  "manualChangeAt": 10.2
+ },
+ {
+  "name": "negated-send-with-request",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show Alex Chen's history, but don't send it",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "negated-only",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Don't send it yet",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "unseen-name",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show Jordan Lee's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "unseen-name-lowercase",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "show jordan's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "explicit-any-no-selection",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show any record's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "no-selection-no-name",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "show the history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "narration",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "This is where residents' details live",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "external-effect",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Send it to Alex Chen",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "row-buttons-named",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r0/h",
+     "role": "button",
+     "label": "History",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r1/h",
+     "role": "button",
+     "label": "History",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r2/h",
+     "role": "button",
+     "label": "History",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    },
+    {
+     "id": "r3/h",
+     "role": "button",
+     "label": "History",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show Alex Moore's history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "row-buttons-selected",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r0/h",
+     "role": "button",
+     "label": "History",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r1/h",
+     "role": "button",
+     "label": "History",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r2/h",
+     "role": "button",
+     "label": "History",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    },
+    {
+     "id": "r3/h",
+     "role": "button",
+     "label": "History",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "show the history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "missing-selection-evidence",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [
+    "selection"
+   ],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "show the history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "control-not-visible",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Archive Sam Okafor",
+   "start": 9.3,
+   "end": 10.5
+  }
+ },
+ {
+  "name": "conflict",
+  "chosen": {
+   "app": "local.fixture.records",
+   "pid": 101,
+   "window": "Fixture Records"
+  },
+  "observation": {
+   "surface": {
+    "app": "local.fixture.records",
+    "pid": 101,
+    "window": "Fixture Records"
+   },
+   "frontmost": true,
+   "capturedAt": 10.0,
+   "elements": [
+    {
+     "id": "b-History",
+     "role": "button",
+     "label": "History"
+    },
+    {
+     "id": "b-Archive",
+     "role": "button",
+     "label": "Archive"
+    },
+    {
+     "id": "b-Send",
+     "role": "button",
+     "label": "Send"
+    },
+    {
+     "id": "r0",
+     "role": "row",
+     "label": "Alex Chen",
+     "selected": true,
+     "hovered": false
+    },
+    {
+     "id": "r0/t",
+     "role": "text",
+     "label": "Alex Chen",
+     "container": "r0"
+    },
+    {
+     "id": "r1",
+     "role": "row",
+     "label": "Alex Moore",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r1/t",
+     "role": "text",
+     "label": "Alex Moore",
+     "container": "r1"
+    },
+    {
+     "id": "r2",
+     "role": "row",
+     "label": "Priya Shah",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r2/t",
+     "role": "text",
+     "label": "Priya Shah",
+     "container": "r2"
+    },
+    {
+     "id": "r3",
+     "role": "row",
+     "label": "Sam Okafor",
+     "selected": false,
+     "hovered": false
+    },
+    {
+     "id": "r3/t",
+     "role": "text",
+     "label": "Sam Okafor",
+     "container": "r3"
+    }
+   ],
+   "missing": [],
+   "source": "fixture"
+  },
+  "utterance": {
+   "text": "Show the history. Actually, don't show the history",
+   "start": 9.3,
+   "end": 10.5
+  }
+ }
+]

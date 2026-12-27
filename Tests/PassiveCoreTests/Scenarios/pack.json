@@ -1,0 +1,8 @@
+{
+  "name": "Fixture records (synthetic)",
+  "capabilities": [
+    { "name": "Show history", "cues": ["history", "show the history", "past changes"], "control": "History", "scope": "record", "effect": "none" },
+    { "name": "Archive record", "cues": ["archive", "put away"], "control": "Archive", "scope": "record", "effect": "external" },
+    { "name": "Send record", "cues": ["send", "send it", "email it"], "control": "Send", "scope": "record", "effect": "external" }
+  ]
+}

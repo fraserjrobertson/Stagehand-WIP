@@ -1,0 +1,253 @@
+{
+  "name": "Sample records (synthetic)",
+  "sample": {
+    "title": "Sample Records",
+    "records": [
+      {
+        "name": "Alex Chen",
+        "details": {
+          "Role": "Tenant",
+          "Building": "North Block",
+          "Since": "2021"
+        },
+        "history": [
+          "Moved in",
+          "Door check passed",
+          "Contact details updated"
+        ]
+      },
+      {
+        "name": "Alex Moore",
+        "details": {
+          "Role": "Leaseholder",
+          "Building": "South Block",
+          "Since": "2019"
+        },
+        "history": [
+          "Purchased",
+          "Survey returned"
+        ]
+      },
+      {
+        "name": "Priya Shah",
+        "details": {
+          "Role": "Tenant",
+          "Building": "North Block",
+          "Since": "2023"
+        },
+        "history": [
+          "Moved in",
+          "Visit arranged"
+        ]
+      },
+      {
+        "name": "Sam Okafor",
+        "details": {
+          "Role": "Tenant",
+          "Building": "West Block",
+          "Since": "2022"
+        },
+        "history": [
+          "Moved in"
+        ]
+      },
+      {
+        "name": "Flat 12",
+        "details": {
+          "Role": "Unit",
+          "Building": "North Block"
+        },
+        "history": [
+          "Inspected"
+        ]
+      }
+    ],
+    "tabs": [
+      "Overview",
+      "History",
+      "Visits",
+      "Letter"
+    ],
+    "fields": {
+      "Visits": [
+        "Date"
+      ]
+    },
+    "buttons": [
+      {
+        "label": "Preview",
+        "tab": "Letter",
+        "sets": {
+          "preview": "{record}"
+        },
+        "effect": "none"
+      },
+      {
+        "label": "Send",
+        "tab": "Letter",
+        "effect": "external",
+        "sets": {}
+      },
+      {
+        "label": "Book",
+        "tab": "Visits",
+        "effect": "external",
+        "sets": {}
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "cues": [
+        "look at",
+        "pull up",
+        "go to"
+      ],
+      "demo": [
+        {
+          "kind": "choose",
+          "target": "Sam Okafor"
+        }
+      ],
+      "setup": []
+    },
+    {
+      "cues": [
+        "history",
+        "past activity"
+      ],
+      "setup": [
+        {
+          "kind": "choose",
+          "target": "Sam Okafor"
+        }
+      ],
+      "demo": [
+        {
+          "kind": "press",
+          "target": "History"
+        }
+      ]
+    },
+    {
+      "cues": [
+        "schedule a visit",
+        "arrange a visit"
+      ],
+      "setup": [
+        {
+          "kind": "choose",
+          "target": "Sam Okafor"
+        }
+      ],
+      "demo": [
+        {
+          "kind": "press",
+          "target": "Visits"
+        },
+        {
+          "kind": "enter",
+          "target": "Date",
+          "value": "2027-01-08"
+        }
+      ]
+    },
+    {
+      "cues": [
+        "preview",
+        "the letter"
+      ],
+      "setup": [
+        {
+          "kind": "choose",
+          "target": "Sam Okafor"
+        }
+      ],
+      "demo": [
+        {
+          "kind": "press",
+          "target": "Letter"
+        },
+        {
+          "kind": "press",
+          "target": "Preview"
+        }
+      ]
+    },
+    {
+      "cues": [
+        "send it",
+        "send the letter"
+      ],
+      "setup": [
+        {
+          "kind": "choose",
+          "target": "Sam Okafor"
+        },
+        {
+          "kind": "press",
+          "target": "Letter"
+        },
+        {
+          "kind": "press",
+          "target": "Preview"
+        }
+      ],
+      "demo": [
+        {
+          "kind": "press",
+          "target": "Send"
+        }
+      ]
+    },
+    {
+      "cues": [
+        "book it",
+        "confirm the visit"
+      ],
+      "setup": [
+        {
+          "kind": "choose",
+          "target": "Sam Okafor"
+        },
+        {
+          "kind": "press",
+          "target": "Visits"
+        },
+        {
+          "kind": "enter",
+          "target": "Date",
+          "value": "2027-01-08"
+        }
+      ],
+      "demo": [
+        {
+          "kind": "press",
+          "target": "Book"
+        }
+      ]
+    }
+  ],
+  "script": [
+    {
+      "say": "Let's look at Alex Chen",
+      "note": "Opens the record"
+    },
+    {
+      "say": "Here's their history",
+      "note": "History tab"
+    },
+    {
+      "say": "Let's schedule a visit for Friday",
+      "note": "Visits form, date filled"
+    },
+    {
+      "say": "Actually Monday",
+      "note": "Only the date changes"
+    },
+    {
+      "say": "We could send it, but let's just see the preview",
+      "note": "Preview only; never sends"
+    }
+  ]
+}

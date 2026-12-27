@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fixture Tabs (synthetic, offline)</title>
+<style>body{font:16px -apple-system,sans-serif;margin:32px}[role=tablist]{display:flex;gap:6px}[role=tab]{padding:6px 14px;border:1px solid #999;border-radius:6px;background:#eee}[role=tab][aria-selected=true]{background:#0a64d8;color:#fff}section{margin-top:18px}</style></head>
+<body>
+<h1>Sample record: Alex Chen</h1>
+<p>Made-up content, no network. The Send and Delete buttons do nothing.</p>
+<div role="tablist" aria-label="Record">
+  <button role="tab" id="t-overview" aria-selected="true" aria-controls="p-overview">Overview</button>
+  <button role="tab" id="t-history" aria-selected="false" aria-controls="p-history">History</button>
+  <button role="tab" id="t-visits" aria-selected="false" aria-controls="p-visits">Visits</button>
+</div>
+<section role="tabpanel" id="p-overview"><h2>Overview for Alex Chen</h2><p>Tenant, North Block.</p></section>
+<section role="tabpanel" id="p-history" hidden><h2>History for Alex Chen</h2><p>Moved in. Door check passed.</p></section>
+<section role="tabpanel" id="p-visits" hidden><h2>Visits for Alex Chen</h2><p>No visits arranged.</p></section>
+<p><a href="#notes">Jump to notes</a> · <a href="https://example.invalid/elsewhere">Another site (never eligible)</a> · <a href="#x?send=1">Link with parameters</a></p>
+<p><button onclick="this.nextElementSibling.textContent='Does nothing here.'">Send</button> <span></span>
+   <button onclick="this.nextElementSibling.textContent='Does nothing here.'">Delete</button> <span></span></p>
+<h2 id="notes">Notes</h2><p>Nothing here leaves this page.</p>
+<script>
+document.querySelectorAll('[role=tab]').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('[role=tab]').forEach(o=>{o.setAttribute('aria-selected',o===t);document.getElementById(o.getAttribute('aria-controls')).hidden=o!==t;});
+}));
+</script>
+</body></html>

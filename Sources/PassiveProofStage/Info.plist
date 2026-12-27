@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>local.passiveproof.stage</string>
+	<key>CFBundleName</key>
+	<string>StageHand</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>StageHand listens only after you press Start, recognises speech on this Mac, and never stores audio.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Speech is recognised on this Mac only. If that isn’t possible, listening stays off.</string>
+</dict>
+</plist>
